@@ -1,4 +1,4 @@
-public class ProgramaPrincipal {
+public class ProgramaPrincipal1 {
     public static void main(String[] args) {
         Runnable tarea = new TareaPasos();
         Thread hilo = new Thread(tarea, "hilo-procesamiento");
